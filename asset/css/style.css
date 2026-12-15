@@ -1,0 +1,89 @@
+*, *::before, *::after { box-sizing: border-box; }
+
+:root {
+    --creme-color: #fdf6ec;
+    --brun-color: #6b3e1f;
+    --dore-color: #d9a441;
+    --texte-color: #2b2118;
+}
+
+header {
+    padding: 1.5rem 2rem;
+    background-color: var(--brun-color);
+}
+
+header h1 {
+    color: var(--creme-color);
+}
+
+body {
+    font-family: "Helvetica Neue", Arial,sans-serif;
+    line-height: 1.6;
+    background-color: var(--creme-color);
+    color: var(--texte-color);
+    margin: 0;
+}
+
+nav a {
+    margin-right: 1rem;
+    color: var(--creme-color);
+    text-decoration:none;
+    border: 1px solid var(--brun-color);
+}
+
+nav a:hover, nav a:focus-visible {
+    outline: none;
+    color: var(--dore-color);
+}
+
+ul>li {
+    list-style-type: none;
+}
+
+li:first-child {
+    color: var(--texte-color);
+}
+
+h1, h2, h3 {
+    font-family: Georgia, "Times New Roman", serif;
+    color: var(--brun-color);
+    text-decoration: underline;
+    text-decoration-color: var(--dore-color);
+    text-decoration-thickness: 1px;
+}
+
+h2 {
+    border-bottom: 3px solid var(--dore-color);
+    padding-bottom: .3rem;
+}
+
+main {
+    padding: 2rem;
+}
+
+p {
+    color: var(--texte-color);
+}
+
+.tradition {
+    color: var(--dore-color);
+    font-size: 1em;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+
+#produits {
+    border: 1px solid var(--brun-color);
+    padding: 1.5rem;
+    border-radius: 10px;
+    margin-bottom: 1.5rem;
+    width: 100%;
+    background-color: none;
+}
+
+footer {
+    background-color: var(--brun-color);
+    color: var(--creme-color);
+    text-align: center;
+    padding: 1rem;
+}

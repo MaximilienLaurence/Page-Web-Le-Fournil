@@ -1,5 +1,7 @@
+/*Selection de tous les éléments */
 *, *::before, *::after { box-sizing: border-box; }
 
+/*Initialisation des variables de couleur */
 :root {
     --creme-color: #fdf6ec;
     --brun-color: #6b3e1f;
@@ -7,15 +9,18 @@
     --texte-color: #2b2118;
 }
 
+/*Mise en page de l'en-tête */
 header {
     padding: 1.5rem 2rem;
     background-color: var(--brun-color);
 }
 
+/*Couleur du titre de l'en-tête */
 header h1 {
     color: var(--creme-color);
 }
 
+/*Mise en page du corps de la page */
 body {
     font-family: "Helvetica Neue", Arial,sans-serif;
     line-height: 1.6;
@@ -24,6 +29,7 @@ body {
     margin: 0;
 }
 
+/*Configuration des liens de navigation */
 nav a {
     margin-right: 1rem;
     color: var(--creme-color);
@@ -31,6 +37,7 @@ nav a {
     border: 1px solid var(--brun-color);
 }
 
+/*Passage au survol */
 nav a:hover, nav a:focus-visible {
     outline: none;
     color: var(--dore-color);
@@ -44,6 +51,7 @@ li:first-child {
     color: var(--texte-color);
 }
 
+/*Mise en page des titres */
 h1, h2, h3 {
     font-family: Georgia, "Times New Roman", serif;
     color: var(--brun-color);
@@ -81,6 +89,31 @@ p {
     background-color: none;
 }
 
+/*Mise en forme de la galerie */
+.gallerie {
+    display: grid;
+    grid-template-columns:repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+}
+
+.gallerie figure {
+    margin: 0;
+    position: relative;
+}
+
+.gallerie img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+    border-radius: 8px;
+}
+
+.gallerie figure :first-child {
+    grid-column: span 2;
+}
+
+/*Mise en forme du pied de page */
 footer {
     background-color: var(--brun-color);
     color: var(--creme-color);
